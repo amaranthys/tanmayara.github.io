@@ -1,0 +1,25 @@
+# Welcome
+
+## Welcome to CPT-363 User Interface Design 👋🏼 <!-- {docsify-ignore} -->
+
+![Welcome sign](images/belinda-fewings-6wAGwpsXHE0-unsplash.jpg ':class=banner-image')
+
+*Photo by Belinda Fewings on [Unsplash](https://unsplash.com/photos/6wAGwpsXHE0)*
+
+To help orientate yourself to the course, explore the [course syllabus](https://canvas.sfu.ca/courses/3703/assignments/syllabus).
+
+Is this your first online course? If so, you might find these articles of help:
+
+* [8 Strategies for Getting the Most Out of an Online Class](https://www.northeastern.edu/graduate/blog/tips-for-taking-online-classes/)
+* [What Makes a Successful Online Learner?](https://web.archive.org/web/20240616204356/https://careerwise.minnstate.edu/education/successonline.html) (archived copy)
+* [Student toolkit to help tackle remote learning](https://socialmediaforlearning.com/2020/03/22/guest-post-a-student-toolkit-to-help-you-tackle-remote-learning-written-by-students-for-students/)
+
+### Things To Do
+
+1. Review the [Course Syllabus](cpt363-basic/syllabus.md) and note key dates.
+2. Look at the first [Module](cpt363-basic/home.md) before our first class.
+3. Explore the weekly [Schedule](cpt363-basic/schedule.md) to see upcoming topics and readings.
+
+### Introductory Reading
+
+<a class="embedly-card" data-card-controls="0" data-card-align="left" href="https://www.nngroup.com/articles/usability-101-introduction-to-usability/">Usability 101: Introduction to Usability</a>
